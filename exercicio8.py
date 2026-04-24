@@ -1,4 +1,4 @@
-def cadastrar_ativo(ativos, nome, tipo, ip):
+def cadastro_ativo(ativos, nome, tipo, ip):
     for ativo in ativos:
         if ativo["ip"] == ip:
             raise ValueError("Erro: IP já cadastrado!")
@@ -58,7 +58,7 @@ while True:
             nome = input("Nome: ")
             tipo = input("Tipo (servidor/estacao/switch/roteador): ")
             ip   = input("IP: ")
-            cadastrar_ativo(ativos, nome, tipo, ip)
+            cadastro_ativo(ativos, nome, tipo, ip)
 
         elif opcao == "2":
             listar_ativos(ativos)

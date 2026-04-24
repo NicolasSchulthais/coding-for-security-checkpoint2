@@ -1,4 +1,4 @@
-def parsear_log(log):
+def parse_log(log):
     partes = log.split("] [")
     if len(partes) < 3:
         raise ValueError("Log malformado")
@@ -25,7 +25,7 @@ def analisar_logs(logs):
 
     for log in logs:
         try:
-            nivel, ip, mensagem = parsear_log(log)
+            nivel, ip, mensagem = parse_log(log)
             contagem[nivel] += 1
             if nivel == "ERROR":
                 erros_por_ip[ip] = erros_por_ip.get(ip, 0) + 1

@@ -1,4 +1,4 @@
-def adicionar_ip(ips, ip):
+def adiciona_ip(ips, ip):
     if ip in ips:
         print("IP já existe na lista!")
     else:
@@ -40,7 +40,7 @@ while True:
 
     if opcao == "1":
         ip = input("Digite o IP: ")
-        adicionar_ip(ips, ip)
+        adiciona_ip(ips, ip)
     elif opcao == "2":
         ip = input("Digite o IP: ")
         remover_ip(ips, ip)

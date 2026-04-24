@@ -1,4 +1,4 @@
-def contar_palavras(texto):
+def contador_palavras(texto):
     contagem = {}
 
     for palavra in texto.lower().split():
@@ -20,4 +20,4 @@ def contar_palavras(texto):
 
 
 texto = input("Digite um texto: ")
-contar_palavras(texto)
+contador_palavras(texto)

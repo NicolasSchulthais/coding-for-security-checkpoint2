@@ -1,4 +1,4 @@
-def calcular(n1, n2, operacao):
+def calcula(n1, n2, operacao):
     if operacao == "+":
         return n1 + n2
     elif operacao == "-":
@@ -22,7 +22,7 @@ while True:
         n2 = float(input("Número 2: "))
         operacao = input("Operação: ")
 
-        resultado = calcular(n1, n2, operacao)
+        resultado = calcula(n1, n2, operacao)
 
     except ValueError as e:
         if "não suportada" in str(e):
